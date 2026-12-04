@@ -1,6 +1,6 @@
 # SIM101: Introduction to Molecular Simulation — Module Overview
 
-> **Note:** This is a compact, synthetic 2-week demo course included with `teaching-wiki-template` to demonstrate every workflow (ingestion, live-poll feedback, contradiction tracking, gap detection, assessment mapping, and student summary generation).
+> **Note:** This is a compact, synthetic 2-week demo course included with `Living-teaching-wiki-template` to demonstrate every workflow (ingestion, live-poll feedback, contradiction tracking, gap detection, assessment mapping, and student summary generation).
 
 ## Intended Learning Outcomes (ILOs)
 - **ILO1:** Explain the mathematical form and physical meaning of classical non-bonded interaction potentials (Lennard-Jones and Coulomb terms). `[raw/module_specs/SIM101_syllabus.md]`

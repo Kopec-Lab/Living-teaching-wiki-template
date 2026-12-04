@@ -107,25 +107,26 @@ flowchart LR
 
 ### 1. Explore the Included Toy Course (`SIM101`)
 
-Clone the repository and run the structural linter on the included synthetic demo:
+Clone the repository (or click **Use this template** on GitHub) and run the structural linter on the included synthetic demo:
 
 ```bash
-git clone https://github.com/<your-org>/teaching-wiki-template.git
-cd teaching-wiki-template
+git clone https://github.com/Kopec-Lab/Living-teaching-wiki-template.git
+cd Living-teaching-wiki-template
 python3 tools/lint_wiki.py
 ```
+
+The linter requires only Python 3.9+ (standard library only) and will report the intentional `CRITICAL` demo contradiction (`C001`) planted in Lecture 1.
 
 You can also open the `wiki/` folder directly as a vault in [Obsidian](https://obsidian.md/) to explore the `[[wikilinks]]` graph, contradictions, glossary, and student summary.
 
 ### 2. Initialize Your Own Course
 
-Reset the repository to a clean blank scaffold for your own module:
+Once you have inspected the `SIM101` demo, reset `raw/` and `wiki/` to a clean blank scaffold for your own module (note: `--force` replaces the included `SIM101` demo files):
 
 ```bash
-python3 tools/new_course.py --code "CHEM201" --title "Physical Chemistry II" --instructor "Dr. Jane Doe"
+python3 tools/new_course.py --code "CHEM201" --title "Physical Chemistry II" --instructor "Dr. Jane Doe" --force
+python3 tools/lint_wiki.py --strict
 ```
-
-*(Add `--force` to overwrite the included `SIM101` demo files after inspecting them.)*
 
 ### 3. Run Agentic Workflows
 
