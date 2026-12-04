@@ -1,0 +1,20 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Agent local settings (machine-specific permissions)
+.claude/settings.local.json
+
+# Obsidian local UI state (keep vault structure portable)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
